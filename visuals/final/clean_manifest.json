@@ -1,0 +1,38 @@
+{
+  "clavius-zentriert": {
+    "path": "final/krater-clavius-zentriert-t0.7.png",
+    "kept": 19,
+    "dropped_clipped": 0,
+    "thresh": 0.7
+  },
+  "clavius-umfeld": {
+    "path": "final/krater-clavius-umfeld-t0.7.png",
+    "kept": 22,
+    "dropped_clipped": 1,
+    "thresh": 0.7
+  },
+  "hochland-ost": {
+    "path": "final/krater-hochland-ost-t0.7.png",
+    "kept": 51,
+    "dropped_clipped": 1,
+    "thresh": 0.7
+  },
+  "tycho-umfeld": {
+    "path": "final/krater-tycho-umfeld-t0.7.png",
+    "kept": 14,
+    "dropped_clipped": 0,
+    "thresh": 0.7
+  },
+  "copernicus-rand": {
+    "path": "final/krater-copernicus-rand-t0.7.png",
+    "kept": 9,
+    "dropped_clipped": 0,
+    "thresh": 0.7
+  },
+  "mare-scherben": {
+    "path": "final/krater-mare-scherben-t0.5.png",
+    "kept": 16,
+    "dropped_clipped": 0,
+    "thresh": 0.5
+  }
+}
